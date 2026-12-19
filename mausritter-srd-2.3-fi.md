@@ -2,10 +2,10 @@
 
 Mausritter Sääntökokoelma (SRD) Versio 2.3\
 SRD päivitetty viimeksi 19.6.2025\
-Käännös päivitetty viimeksi 19.7.2025
+Käännös päivitetty viimeksi 19.12.2026
 
 Copyright 2025 Isaac Williams\
-Käännös [Kari Silvennoinen](https://kalifi.org/), 2025
+Käännös [Kari Silvennoinen](https://kalifi.org/), 2025 - 2026
 
 **Mausritter sääntökokoelman (System Reference Document, SRD)** teksti on lisensoitu [Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) -lisenssillä.
 
@@ -422,7 +422,7 @@ Taistelukierroksen vuorollasi hiiresi voi **liikkua** enintään 30cm ja suoritt
 
 **Hyökkäykset osuvat aina.** Heitä aseesi noppaa ja tee vastustajaan tuloksen verran vahinkoa, vähennettynä hänen panssarillaan.
 
-Kun hyökkäys on **heikentynyt**, kuten silloin kun ammutaan kohti suojaa tai kun taistellaan kiinniotettuna, heitetään aseesta riippumatta **d4** vahingon määrittämiseksi. Hyökkäyksen ollessa **vahvistunut** taktisen liikkeen ansiosta tai kun vastustaja on haavoittuvainen, heitetään **d12**.
+Kun hyökkäys on **heikentynyt**, kuten silloin kun ammutaan kohti suojaa tai kun taistellaan kiinniotettuna, heitetään aseesta riippumatta **d4** vahingon määrittämiseksi. Hyökkäyksen ollessa **vahvennettu** taktisen liikkeen ansiosta tai kun vastustaja on haavoittuvainen, heitetään **d12**.
 
 ### Osumasuojaus ja vahinko
 
@@ -617,7 +617,7 @@ Sotajoukot vievät 1000p viikossa ylläpitoon ja palkkaan. Maksamatta jättämin
 
 Sotajoukkojen ja sotajoukkojen kokoisten olentojen väliset taistelut toimivat samalla tavalla kuin pienten yksilöiden väliset taistelut. Hyökkäykset aiheuttavat vahinkoa ensin HP:hen, sitten STR:ään.
 
-Sotajoukon hyökkäykset ei-sotajoukon kokoisia olentoja vastaan ovat vahvistuneita, ei-sotajoukon kokoisista olennoista saatu vahinko jätetään huomioimatta, ellei se ole erityisen tuhoisaa tai suurta.
+Sotajoukon hyökkäykset ei-sotajoukon kokoisia olentoja vastaan ovat vahvennettuja, ei-sotajoukon kokoisista olennoista saatu vahinko jätetään huomioimatta, ellei se ole erityisen tuhoisaa tai suurta.
 
 ### Sotilastappiot
 
@@ -1988,7 +1988,7 @@ Ne voi **korjata** joko **erittäin taitava seppä** tai epätavallisen **käyt�
 | 4   | Käärmeen hammas            | Kriittinen vahinko: Aiheuta lisäksi d6 DEX-vahinkoa                                                       |
 | 5   | Lelusotilaan sapeli        | Käytettäessä: Jos johdat sotajoukkoa, heillä on +1 panssari                                               |
 | 6   | Veden silottelema lasi     | Käytettäessä: Voit pidättää hengitystäsi veden alla 1 Vuoron ajan                                         |
-| 7   | Sudenhammas                | Kriittinen vahinko: Seuraava hyökkäyksesi on Vahvistunut                                                  |
+| 7   | Sudenhammas                | Kriittinen vahinko: Seuraava hyökkäyksesi on Vahvennettu                                                  |
 | 8   | Hopeinen ompeluneula       | Kriittinen vahinko: Poista kaikki käyttöpisteet varustepaikoissasi olevasta esineestä, joka ei ole loitsu |
 | 9   | Piikikäs ruusun varsi      | Kriittinen vahinko: Poista Olotila                                                                        |
 | 10  | Jähmettynyt varjo          | Käytettäessä: Olet näkymätön, kun seisot täysin paikallasi                                                |
